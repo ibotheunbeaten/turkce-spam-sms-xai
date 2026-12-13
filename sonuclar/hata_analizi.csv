@@ -1,0 +1,9 @@
+﻿test_idx,Message,y_true,label_text,bert_pred,bert_prob,svm_pred,svm_prob,lr_pred,lr_prob
+358,Instagram sayfamizi takip edenler bebegi icin ALTIN BiLEKLiK* kazanma firsati yakaliyor!,1,Spam,1,0.9976,0,0.3097,0,0.2184
+492,Tüm Akıllı Telefon Aksesuarlarında KARGO BEDAVA - 1 GÜNDE TESLİMAT ve KAPIDA ÖDEME Kolaylığı.,1,Spam,1,0.999,0,0.1816,0,0.2226
+656,"Kendi aramizda parti yapip eglenecegiz, sende katilmak istermisin? Aramiza katilmak icin tanisalim, konusalim. Asi kizlar  bu numara da 0888 213 05 05",1,Spam,0,0.004,1,0.867,1,0.9107
+680,"Bahcede, sinifta, kampuste mevsim sonbahar. 2014 Sonbahar Koleksiyonumuz magazalarimizda ve internet magazamizda satisa sunulmustur.",1,Spam,1,0.996,1,0.6043,0,0.4003
+757,Kardes sanada mahcup oldum ama inan ogrenciler mahfetti beni. Yonetim illa bi topluluk cagirmali diyo cocuklarda dersler yogun vizeler geldi diyo. 8.30 da geliceklerdi gene yoklar. Biraz daha sabir. Su sinavlarini atlatsinlar ben biliyorum onlara yapacagi,0,Normal,0,0.0006,1,0.5415,1,0.7751
+802,Satinalmak istediginiz 2. aracin kazasi hasari var mi ogrenmek icin PLAKAsini yazin 5664e gonderin (4TL),1,Spam,1,0.998,0,0.4147,0,0.2992
+842,Bilmiyorum birinci kız gerontolojiden mezunu. O yüzden diploma notu çok yüksek. İlk sırada 93. mahmut hoca öyle bir adam zaten lisansta bile sevdiği cemaatten olan öğrencilere soruları verirdi. Ama en yüksek not 65 yani onun soruyu bence kimse yapamamış,0,Normal,0,0.0012,0,0.3567,1,0.7287
+862,Simdi figen abla aradi beni engelsizcalistay ile ilgili disardan girilmiyormus baktim dis ip 211 yerine 212 yaziyor degistirdim sen girilmesin die bilerek mi yapmistin,0,Normal,0,0.0008,0,0.413,1,0.5173

@@ -1,0 +1,6 @@
+﻿Model,CV F1 (Ort ± Std),Accuracy,Precision,Recall,F1-Score,ROC-AUC
+Naive Bayes (TF-IDF),0.9673 ± 0.0062,0.962,0.9383,0.9941,0.9654,0.9992
+Lojistik Regresyon (TF-IDF),0.9916 ± 0.0020,0.9937,0.9941,0.9941,0.9941,0.9997
+Lineer SVM (TF-IDF),0.9938 ± 0.0021,0.9937,0.9902,0.998,0.9941,0.9999
+Lojistik Regresyon (TF-IDF + Özellik),0.9948 ± 0.0015,0.9926,0.994,0.9921,0.9931,0.9999
+Lineer SVM (TF-IDF + Özellik),0.9960 ± 0.0018,0.9958,0.998,0.9941,0.996,1.0
